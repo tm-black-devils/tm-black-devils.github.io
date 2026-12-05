@@ -163,3 +163,33 @@ footer {
   font-size: 0.85rem;
   border-top: 1px solid #1f1f24;
 }
+.sub-heading {
+  margin: 2rem 0 1rem;
+  font-size: 1.25rem;
+  color: #f4f4f6;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+.gallery-card {
+  background: #151519;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #2c2c35;
+  text-align: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.gallery-card:hover {
+  transform: translateY(-3px);
+  border-color: #e60000;
+}
+.gallery-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+  display: block;
+}
